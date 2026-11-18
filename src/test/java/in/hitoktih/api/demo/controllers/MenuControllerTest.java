@@ -4,6 +4,7 @@ import in.hitoktih.api.demo.models.MenuItem;
 import in.hitoktih.api.demo.service.MenuService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.springframework.http.converter.json.MappingJackson2HttpMessageConverter;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.setup.MockMvcBuilders;
@@ -31,7 +32,7 @@ class MenuControllerTest {
     void setUp() {
         menuService = mock(MenuService.class);
         mockMvc = MockMvcBuilders.standaloneSetup(new MenuController(menuService))
-                .setMessageConverters(new org.springframework.http.converter.json.JacksonJsonHttpMessageConverter())
+                .setMessageConverters(new MappingJackson2HttpMessageConverter())
                 .build();
     }
 

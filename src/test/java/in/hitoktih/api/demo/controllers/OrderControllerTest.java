@@ -6,6 +6,7 @@ import in.hitoktih.api.demo.models.OrderStatus;
 import in.hitoktih.api.demo.service.OrderService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.springframework.http.converter.json.MappingJackson2HttpMessageConverter;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.setup.MockMvcBuilders;
@@ -32,7 +33,7 @@ class OrderControllerTest {
     void setUp() {
         orderService = mock(OrderService.class);
         mockMvc = MockMvcBuilders.standaloneSetup(new OrderController(orderService))
-                .setMessageConverters(new org.springframework.http.converter.json.JacksonJsonHttpMessageConverter())
+                .setMessageConverters(new MappingJackson2HttpMessageConverter())
                 .build();
     }
 
