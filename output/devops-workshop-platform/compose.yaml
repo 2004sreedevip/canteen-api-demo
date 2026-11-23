@@ -1,0 +1,5 @@
+services:
+  canteen-api:
+    image: "${IMAGE_URI:?Set IMAGE_URI in .env to the ECR image URI}"
+    ports:
+      - "9000:9000"

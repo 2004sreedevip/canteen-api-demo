@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Local telemetry credentials and private discovery data
+telemetry/.private/
+telemetry/.env
+telemetry/scripts/__pycache__/
+telemetry/config/fleet.json
+telemetry/analytics/__pycache__/
