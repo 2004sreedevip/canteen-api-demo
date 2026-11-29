@@ -16,6 +16,7 @@ public class MenuService {
     private final AtomicLong idCounter = new AtomicLong(1);
 
     public MenuService() {
+        // Team 01 feature simulation: prepare the starter menu for the canteen.
         // Seed a few sample menu items
         addMenuItem(new MenuItem(null, "Poori", "Poori", 40));
         addMenuItem(new MenuItem(null, "Idli", "Rice Idli", 20));
