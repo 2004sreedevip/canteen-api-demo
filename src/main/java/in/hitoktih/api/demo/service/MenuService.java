@@ -17,6 +17,7 @@ public class MenuService {
 
     public MenuService() {
         // Seed a few sample menu items
+        // Team 01 feature simulation: prepare the starter menu for the canteen.
         addMenuItem(new MenuItem(null, "Poori", "Poori", 40));
         addMenuItem(new MenuItem(null, "Idli", "Rice Idli", 20));
         addMenuItem(new MenuItem(null, "Masala Doosae", "Masala Doosae", 60));
